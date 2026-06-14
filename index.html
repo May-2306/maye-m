@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python程序设计基础 8天冲刺练习</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">郑州西亚斯学院 · 经济与管理学院 · 大一</p>
+      <h1>Python程序设计基础 期末冲刺练习</h1>
+      <p class="subtitle">考试日期：2026年6月22日 · 闭卷 · 试卷五部分 · 教材第1-9章</p>
+    </div>
+    <div class="countdown" aria-label="考试倒计时">
+      <span id="daysLeft">8</span>
+      <small>天后考试</small>
+    </div>
+  </header>
+
+  <main>
+    <section class="overview">
+      <div class="panel focus-panel">
+        <h2>考试大纲速览</h2>
+        <div class="weight-grid">
+          <div><strong>单选</strong><span>30题 / 30分</span></div>
+          <div><strong>多选</strong><span>5题 / 10分</span></div>
+          <div><strong>判断</strong><span>20题 / 20分</span></div>
+          <div><strong>填空</strong><span>5题 / 10分</span></div>
+          <div><strong>简答/编程</strong><span>3题 / 30分</span></div>
+        </div>
+        <p>重点章节：程序设计基本方法、Python程序实例、基本数据类型、控制结构、函数、组合数据类型、文件与数据格式化、程序设计方法论、科学计算和可视化。</p>
+      </div>
+      <div class="panel today-panel">
+        <h2>今日任务</h2>
+        <p id="todayTask">加载中...</p>
+        <div class="progress-line">
+          <span>复习窗口</span>
+          <strong>6月14日 - 6月21日</strong>
+        </div>
+        <p class="note">你写的“2.14号”我按当前日期和“还剩8天”理解为“6.14号”。网页中也保留完整冲刺安排。</p>
+      </div>
+    </section>
+
+    <section class="schedule-section">
+      <div class="section-head">
+        <h2>8天复习安排</h2>
+        <p>每天按“知识点复盘 → 题型训练 → 编程手写”推进，最后两天做整卷模拟。</p>
+      </div>
+      <div id="schedule" class="schedule"></div>
+    </section>
+
+    <section class="practice-layout">
+      <aside class="practice-nav panel">
+        <h2>练习题库</h2>
+        <button class="tab active" data-type="single">单选题</button>
+        <button class="tab" data-type="multi">多选题</button>
+        <button class="tab" data-type="judge">判断题</button>
+        <button class="tab" data-type="blank">填空题</button>
+        <button class="tab" data-type="code">简答/编程题</button>
+        <button class="tab" data-type="wrong">错题本</button>
+      </aside>
+
+      <section class="question-panel panel">
+        <div class="question-toolbar">
+          <div>
+            <p class="eyebrow" id="typeLabel">单选题</p>
+            <h2 id="questionTitle">第1题</h2>
+          </div>
+          <div class="score-box">
+            <span id="scoreText">0 / 0</span>
+            <small>本轮得分</small>
+          </div>
+        </div>
+        <article id="questionCard" class="question-card"></article>
+        <div class="actions">
+          <button id="checkBtn" class="primary">提交答案</button>
+          <button id="nextBtn">下一题</button>
+          <button id="resetBtn">重做本类</button>
+        </div>
+      </section>
+    </section>
+
+    <section class="panel tips">
+      <h2>考前提醒</h2>
+      <div class="tip-grid">
+        <p><strong>闭卷更看重语法细节：</strong>优先背熟变量命名、缩进、分支循环、列表字典、函数参数、文件打开模式。</p>
+        <p><strong>编程题先写思路：</strong>输入、处理、输出三步拆开，避免一上来就堆代码。</p>
+        <p><strong>多选题别贪：</strong>不确定的选项先用反例判断，例如可变/不可变、索引边界、返回值类型。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
